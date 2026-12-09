@@ -1,0 +1,104 @@
+#fuente1 {
+    font-style: italic;
+    text-align: right;
+}
+
+#fuente2 {
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+
+#fuente3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 120%;
+}
+
+#fuente4 {
+    font-weight: bold;
+    text-shadow: 3px 3px 3px #2e8b57;
+}
+
+.contenedor {
+    display: inline-block;
+    vertical-align: top;
+    width: 400px;
+    height: 200px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding-top: 5px;
+}
+
+
+#caja_1 {
+    background-color: #c2d18e;
+}
+
+#caja_2 {
+    background-color: #8fd3c7;
+}
+
+#caja_3 {
+    background-color: #c38fd3;
+}
+
+
+#caja_1 a {
+    display: inline-block;
+    width: 100px;
+    height: 50px;
+    color: white;
+}
+
+
+#caja_2 a {
+    display: block;
+    width: 100px;
+    height: 50px;
+    color: white;
+}
+
+
+.enlace_DuckDuckGo {
+    background-color: darkred;
+}
+
+.enlace_Ecosia {
+    background-color: green;
+}
+
+.enlace_Google {
+    background-color: blue;
+}
+
+.enlace_Facebook {
+    background-color: darkred;
+}
+
+.enlace_Twitter {
+    background-color: green;
+}
+
+.enlace_Pinterest {
+    background-color: blue;
+}
+
+
+#caja_3 a {
+    text-decoration: none;
+    color: white;
+    font-family: Georgia, serif;
+    margin-right: 5px;
+}
+
+#caja_3 a:hover {
+    font-weight: bold;
+    color: purple;
+}
+
+#div2 {
+    margin: 200px;
+    width: 200px;
+    background-image: url(../img/imagen_lenguaje.jpg);
+    background-repeat: repeat;
+    border: 2px solid black;
+}
