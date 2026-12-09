@@ -98,7 +98,5 @@
 #div2 {
     margin: 200px;
     width: 200px;
-    background-image: url(../img/imagen_lenguaje.jpg);
-    background-repeat: repeat;
     border: 2px solid black;
 }

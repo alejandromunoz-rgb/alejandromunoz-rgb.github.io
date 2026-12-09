@@ -1,0 +1,24 @@
+.div1{
+    height: 200px;
+    width: 200px;
+    background-image: url("../img/suiza_nueva.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 5px solid yellow;
+}
+.div2{
+    height: 200px;
+    width: 200px;
+    background-image: url("../img/suiza_nueva.png");
+    background-repeat: repeat-x;
+    background-position: bottom;
+    border: 5px solid red;
+}
+.div3{
+    height: 200px;
+    width: 200px;
+    background-image: url("../img/suiza_nueva.png");
+    background-repeat: repeat-y;
+    background-position: right;
+    border: 5px solid blue;
+}
